@@ -1,0 +1,43 @@
+{
+  "name": "vexel",
+  "private": true,
+  "version": "0.5.1",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 1420 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 1420",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:scripts": "node --test tests/scripts/*.test.mjs",
+    "test:watch": "vitest",
+    "tauri": "node engine/scripts/tauri-run.mjs",
+    "tauri:dev": "node engine/scripts/tauri-run.mjs dev",
+    "tauri:build": "node engine/scripts/tauri-run.mjs build"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@tauri-apps/api": "~2.12.5",
+    "clsx": "^2.1.1",
+    "emojibase-data": "^18.0.0",
+    "lightweight-charts": "^5.0.0",
+    "lucide-react": "^0.475.0",
+    "motion": "^12.4.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.0.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.6",
+    "@tauri-apps/cli": "~2.12.6",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.6",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^5.1.2"
+  }
+}
